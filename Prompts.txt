@@ -1,0 +1,26 @@
+You are a software developer.
+
+I want you to build software that tracks and detects fraudulent email messages and communication. I want you to go the route of detection using language, morphosyntactic variations in grammar and sentence structure to be precise, to make this detection using the software. I believe this is a unique angle. Pick out nuances using this specific aspect of grammar and other details that will make this software unique.
+
+Give me the complete codes in HTML, CSS and Javascript separately.
+
+Add specific details that apply to such software but add a twist that makes it unique. I want this software to be usable by anyone who uses email to communicate, whether for work or personal reasons. Make it integrable and automated once downloaded so that even the elderly and uneducated can benefit from it to avoid being scammed.
+
+I want you to separate HTML codes from CSS codes and Javascript, no inline styling.
+Make sure to comment on every line of code so it's easy for me to understand what you have done.
+
+None of the buttons are working or interactive.
+Fix the codes and make them work so that I can run a demo and scan a few emails to check how it works.
+
+I want you to tweak this app to be scalable and fully functional and more robust. First, break the descriptions, like identity vagueness, morphosyntactic drift, and semantic incongruity into individual pages that fully describes each of them in detail.
+
+Add a nav bar with drop-down menu items that lead to individual pages. Add a subscription area where users can upgrade to premium and business plans, and explain each plain as clearly as possible in their unique page. It should be free, business, and premium plans, with premium being the highest. Offer unique perks for each succeeding plan.
+
+Add a footer and improve the hero section without changing the design or UI. Also, add a blog section with a few articles that explain different aspects of fraud and detection and differentiation between legitimate and scam messages to educate users. Use low hanging but highly valuable keywords in this niche to make the blog articles work. Write about 5 or 6 unique and ranking articles according to all SEO and search engine, GEO and AEO requirements.
+
+Additionally, add a contact page with a form for anyone who wants to contact the owners. Use a unique email like info@mailguard.com
+
+Add any other important detail to this web app and get to the point where it is ready to launch at the click of a button. Make it good.
+
+MorphoShield is a better name. MailGuard is already taken.
+
